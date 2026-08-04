@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Government Verification Portal
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="verify.css"
+    >
+
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="main-container">
+
+
+
+        <!-- LEFT PANEL -->
+        <div class="info-panel">
+
+            <div class="govt-badge">
+
+                🏛 GOVERNMENT OF INDIA
+
+            </div>
+
+            <h1>
+                LANDSURE
+            </h1>
+
+            <h2>
+                Blockchain Verification Portal
+            </h2>
+
+            <p>
+                Official decentralized land governance and digital property verification platform.
+            </p>
+
+
+
+            <div class="status-box">
+
+                <div class="status-item">
+
+                    <span class="dot green"></span>
+
+                    Aadhaar Verification Active
+
+                </div>
+
+                <div class="status-item">
+
+                    <span class="dot blue"></span>
+
+                    Blockchain Sync Enabled
+
+                </div>
+
+                <div class="status-item">
+
+                    <span class="dot orange"></span>
+
+                    Govt Officer Approval Required
+
+                </div>
+
+            </div>
+
+
+
+            <div class="features">
+
+                <div class="feature-card">
+
+                    ✅ Smart Contract Security
+
+                </div>
+
+                <div class="feature-card">
+
+                    ✅ NFT Based Ownership
+
+                </div>
+
+                <div class="feature-card">
+
+                    ✅ Government Verified Transactions
+
+                </div>
+
+                <div class="feature-card">
+
+                    ✅ Decentralized Marketplace
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- RIGHT PANEL -->
+        <div class="form-panel">
+
+            <div class="form-card">
+
+                <h2>
+                    LAND REGISTRATION FORM
+                </h2>
+
+                <p>
+                    Fill all details in presence of authorized government officer.
+                </p>
+
+
+
+                <div class="form-grid">
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Full Name"
+                    >
+
+                    <input
+                        type="text"
+                        id="aadhaar"
+                        placeholder="Aadhaar Number"
+                    >
+
+                    <input
+                        type="text"
+                        id="pan"
+                        placeholder="PAN Number"
+                    >
+
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="Land Location"
+                    >
+
+                    <input
+                        type="number"
+                        id="area"
+                        placeholder="Area (sq ft)"
+                    >
+
+                    <input
+                        type="number"
+                        id="price"
+                        placeholder="Price In ETH"
+                    >
+
+                    <input
+                        type="text"
+                        id="officer"
+                        placeholder="Government Officer ID"
+                    >
+
+                    <input
+                        type="text"
+                        placeholder="District Name"
+                    >
+
+                </div>
+
+
+
+                <!-- FILE UPLOADS -->
+                <div class="upload-section">
+
+                    <label>
+                        Upload Aadhaar
+                    </label>
+
+                    <input type="file">
+
+                    <label>
+                        Upload PAN
+                    </label>
+
+                    <input type="file">
+
+                    <label>
+    Upload Land Deed
+</label>
+
+<input
+    type="file"
+    id="deedFile"
+    accept="image/*,.pdf"
+/>
+
+                </div>
+
+
+
+                <!-- AGREEMENT -->
+                <div class="agreement">
+
+                    <input
+                        type="checkbox"
+                        id="agree"
+                    >
+
+                    <label for="agree">
+
+                        I confirm all details are correct and verified in presence of government authority.
+
+                    </label>
+
+                </div>
+
+
+
+                <!-- BUTTON -->
+                <button
+                    id="submitVerification"
+                >
+
+                    SUBMIT FOR GOVERNMENT APPROVAL
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.1/dist/ethers.umd.min.js"></script>
+
+    <script src="abi.js"></script>
+
+    <script src="register.js"></script>
+
+</body>
+
+</html>
